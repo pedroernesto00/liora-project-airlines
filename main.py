@@ -27,7 +27,7 @@ def get_weather():
     max_date = '2024-12-31' if last_recovered_date == None else last_recovered_date
     begin_date = datetime.strptime(max_date, "%Y-%m-%d").date() + timedelta(days=1)
     current_date = begin_date
-    end_date = current_date + timedelta(days=14)
+    end_date = current_date + timedelta(days=12)
     today = date.today() + timedelta(days=-1)
 
     err = None
